@@ -1,0 +1,1 @@
+Mini-cours d'algorithmique qui va tenter de partir de zéro. Il existe plusieurs représentations d'algorithme, comme les logigrammes ou les diagrammes d'activités uml. On utilisera ici le pseudo-code, qui peut se traduire facilement dans d'autres langages de programmation (j'accompagnerai d'exemples en Python).
