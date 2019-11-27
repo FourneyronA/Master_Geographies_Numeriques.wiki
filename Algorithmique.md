@@ -20,7 +20,7 @@ Les principaux types de variables :
 | Entier | -666, -42, 0, 1337 |
 | Réel | -6.66, -4.2, 0.24, 3.1415 |
 | Caractère | 'Q', 'G', 'I', 'S' |
-| Chaîne de caractères | "QGIS", "Linux", Géonum" |
+| Chaîne de caractères | "QGIS", "Linux", "Géonum" |
 | Booléen | Vrai, Faux |
 
 En pseudo-code, on déclare en général les variables et leur type en en-tête avant les instructions :
