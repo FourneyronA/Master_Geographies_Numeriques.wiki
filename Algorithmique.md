@@ -20,7 +20,7 @@ Les principaux types de variables :
 | Entier | -666, -42, 0, 1337 |
 | Réel | -6.66, -4.2, 0.24, 3.1415 |
 | Caractère | 'Q', 'G', 'I', 'S' |
-| Chaîne de caractères | "QGIS", "Linux", "Géonum" |
+| Chaîne de caractères | "QGIS", "Linux", Géonum" |
 | Booléen | Vrai, Faux |
 
 En pseudo-code, on déclare en général les variables et leur type en en-tête avant les instructions :
@@ -66,5 +66,51 @@ b = a
 
 C'est un peu moisi mais c'est la base, la suite va permettre de réaliser des programmes un peu plus avancés 😄 .
 
+## Les opérateurs
 
+Les principaux opérateurs
+
+| Opérateur | Signification |
+| --- | --- |
+| + | Addition |
+| - | Soustraction |
+| * | Multiplication |
+| / | Division |
+| % | Modulo |
+| ET | Et logique |
+| OU | Ou logique |
+
+Les opérateurs vont s'appliquer entre deux variables pour les manipuler. Exemple d'une multiplication entre deux entiers :
+
+```
+Entier x, y ,z
+Début
+x ← 3
+y ← 9
+z ← x * y
+Fin
+```
+
+Où z vaudra 27. L'intérêt est limité et on pourrait faire le programme précédent en plus court :
+
+```
+Entier z
+Début
+z ← 3 * 9
+Fin
+```
+
+On va s'attarder sur trois opérateurs un peu spécifiques : le modulo (%), et les opérateurs logiques ET et OU.
+
+## Modulo
+
+Le modulo correspond au reste d'une division entière. Un exemple basique : 3/2 = 1.5 en réel, mais 1 en entier, et reste 1. Ce reste correspond au résultat du modulo.
+Exemples :
+* ```3%2``` vaudra 1.
+* ```3%3``` vaudra 0.
+* ```3%4``` vaudra 3. Et pour tout modulo par une valeur supérieure à 3, le résultat vaudra 3.
+
+Plusieurs utilisations possibles du modulo : déterminer si un nombre est pair en effectuant un %2, limiter un nombre aléatoire à un maximum, etc.
+
+## Opérateurs logiques
  
