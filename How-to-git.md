@@ -36,7 +36,8 @@ Vous pouvez remplir les différents champs pour indiquer en quoi consister votre
 Pas de peur a avoir GitHub sauvegarde les versions précédentes en cas de pépins ! 
 
 ### Autres fonctionnalités à savoir
-Grâce a GitHub vous pouvez aussi permettre ! 
+Grâce a GitHub vous pouvez aussi : 
+* Créer autant de répertoire de projet que souhaité 
 * Créer des clones du répertoire
 * Alimenter un wiki
 * Créer des site web
