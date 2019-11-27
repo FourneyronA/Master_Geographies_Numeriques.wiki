@@ -83,7 +83,7 @@ Les principaux opérateurs
 Les opérateurs vont s'appliquer entre deux variables pour les manipuler. Exemple d'une multiplication entre deux entiers :
 
 ```
-Entier x, y ,z
+Entier x, y, z
 Début
 x ← 3
 y ← 9
@@ -114,3 +114,8 @@ Plusieurs utilisations possibles du modulo : déterminer si un nombre est pair e
 
 ## Opérateurs logiques
  
+Les opérateur logiques vont surtout servir pour les conditions mais peuvent aussi s'appliquer aux variables booléennes.
+
+**Cas du ET logique** : le résultat vaudra Vrai si toutes les opérandes valent Vrai. Par exemple, ```Vrai ET Faux``` vaudra Faux, ```Faux ET Faux``` vaudra Faux et ```Vrai ET Vrai``` vaudra Vrai.
+
+**Cas du OU logique** : le résultat vaudra Vrai si au moins l'une des opérandes vaut Vrai. Par exemple, ```Vrai OU Faux``` vaudra Vrai, ```Faux OU Faux``` vaudra Faux, ```Vrai OU Vrai``` vaudra Vrai. 
