@@ -42,7 +42,7 @@ Grâce a GitHub vous pouvez aussi :
 * Alimenter un wiki
 * Créer des site web
 * Gérer un projet géonumérique à plusieurs 
-* Et bien plus encore !_ (je suis encore débutant)_
+* Et bien plus encore ! _(je suis encore débutant)_
 
 
 
