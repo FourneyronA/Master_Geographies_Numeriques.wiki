@@ -34,3 +34,21 @@ Sous Windows, l'éditeur de texte ouvert par défaut est le bloc-note (ou Visual
 git commit -m "message du commit"
 ```
 
+## Pusher son dépôt
+
+L'intérêt de git est qu'il permet d'exporter son code sur un dépôt distant pour travailler à plusieurs. Pour cela, il est tout d'abord nécessaire de déclarer le dépôt distant associé à notre git. Cela se fait avec avec la commande :
+
+```bash
+git remote add origin adresse_du_depot
+```
+
+Une fois l'adresse ajoutée, on peut "pousser" notre dépôt local vers le dépôt distant par la commande :
+
+```bash
+git push origin master
+```
+Petite explication des paramètres : origin indique que l'on pousse vers le dépôt à l'adresse origin, précisée précédemment. master signifie que l'on pousse vers la branche distante master. Si vous n'avez pas plusieurs branches, ne vous en souciez pas. Dans le cas contraire, direction How to git avancé.
+
+Have fun :smile: !
+
+
